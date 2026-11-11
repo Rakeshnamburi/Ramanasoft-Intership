@@ -42,7 +42,7 @@ textBox3.grid(row=2, column=1)
 
 
 Label(root, text="My Interest Amount(Every Month) is:").grid(row=8, column=0)
-Label(root, textvariable=my_text, fg="black").grid(row=8, column=1)
+Label(root, textvariable=my_text, fg="red").grid(row=8, column=1)
 
 
 
