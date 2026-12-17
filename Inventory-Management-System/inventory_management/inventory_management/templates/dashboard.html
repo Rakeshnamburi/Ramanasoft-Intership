@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="text-center mb-4">
+    Inventory Management Dashboard
+</h2>
+
+<div class="row g-3">
+
+    <div class="col-md-4">
+        <div class="card bg-primary text-white">
+            <div class="card-body">
+                <h4>Customers</h4>
+                <a href="{% url 'customers' %}" class="btn btn-light">
+                    View Customers
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card bg-success text-white">
+            <div class="card-body">
+                <h4>Products</h4>
+                <a href="{% url 'products' %}" class="btn btn-light">
+                    View Products
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card bg-warning">
+            <div class="card-body">
+                <h4>Suppliers</h4>
+                <a href="{% url 'suppliers' %}" class="btn btn-dark">
+                    View Suppliers
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
